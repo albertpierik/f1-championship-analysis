@@ -1,0 +1,330 @@
+,driverId,driverCode,constructorName,position_race1,grid_race1,points_race1,season,position_race2,grid_race2,points_race2,standings_position,standings_points,champion,points_after_2_races,position_after_2_races,position_after_2_category
+0,alonso,ALO,Ferrari,1,3,25.0,2010,4,3,12.0,2.0,252.0,0,37.0,1,P1
+1,massa,MAS,Ferrari,2,2,18.0,2010,3,5,15.0,6.0,144.0,0,33.0,2,P2
+2,hamilton,HAM,McLaren,3,4,15.0,2010,6,11,8.0,4.0,240.0,0,23.0,4,Other position
+3,vettel,VET,Red Bull,4,1,12.0,2010,17,1,0.0,1.0,256.0,1,12.0,7,Other position
+4,rosberg,ROS,Mercedes,5,5,10.0,2010,5,6,10.0,7.0,142.0,0,20.0,5,Other position
+5,michael_schumacher,MSC,Mercedes,6,7,8.0,2010,10,7,1.0,9.0,72.0,0,9.0,8,Other position
+6,button,BUT,McLaren,7,8,6.0,2010,1,4,25.0,5.0,214.0,0,31.0,3,P3
+7,webber,WEB,Red Bull,8,6,4.0,2010,9,2,2.0,3.0,242.0,0,6.0,10,Other position
+8,liuzzi,LIU,Force India,9,12,2.0,2010,7,13,6.0,15.0,21.0,0,8.0,9,Other position
+9,barrichello,BAR,Williams,10,11,1.0,2010,8,8,4.0,10.0,47.0,0,5.0,11,Other position
+10,kubica,KUB,Renault,11,9,0.0,2010,2,9,18.0,8.0,136.0,0,18.0,6,Other position
+11,sutil,SUT,Force India,12,10,0.0,2010,18,10,0.0,11.0,47.0,0,0.0,18,Other position
+12,alguersuari,ALG,Toro Rosso,13,18,0.0,2010,11,17,0.0,19.0,5.0,0,0.0,18,Other position
+13,hulkenberg,HUL,Williams,14,13,0.0,2010,22,15,0.0,14.0,22.0,0,0.0,18,Other position
+14,kovalainen,KOV,Lotus,15,21,0.0,2010,13,19,0.0,20.0,0.0,0,0.0,18,Other position
+15,buemi,BUE,Toro Rosso,16,15,0.0,2010,21,12,0.0,16.0,8.0,0,0.0,18,Other position
+16,trulli,TRU,Lotus,17,20,0.0,2010,24,20,0.0,21.0,0.0,0,0.0,18,Other position
+17,rosa,DLR,Sauber,18,14,0.0,2010,12,14,0.0,17.0,6.0,0,0.0,18,Other position
+18,bruno_senna,SEN,HRT,19,23,0.0,2010,20,21,0.0,23.0,0.0,0,0.0,18,Other position
+19,glock,GLO,Virgin,20,19,0.0,2010,15,23,0.0,25.0,0.0,0,0.0,18,Other position
+20,petrov,PET,Renault,21,17,0.0,2010,19,18,0.0,13.0,27.0,0,0.0,18,Other position
+21,kobayashi,KOB,Sauber,22,16,0.0,2010,23,16,0.0,12.0,32.0,0,0.0,18,Other position
+22,grassi,DIG,Virgin,23,22,0.0,2010,16,24,0.0,24.0,0.0,0,0.0,18,Other position
+23,chandhok,CHA,HRT,24,24,0.0,2010,14,22,0.0,22.0,0.0,0,0.0,18,Other position
+24,vettel,VET,Red Bull,1,1,25.0,2011,1,1,25.0,1.0,392.0,1,50.0,1,P1
+25,hamilton,HAM,McLaren,2,2,18.0,2011,8,2,4.0,5.0,227.0,0,22.0,3,P3
+26,petrov,PET,Renault,3,6,15.0,2011,17,8,0.0,10.0,37.0,0,15.0,7,Other position
+27,alonso,ALO,Ferrari,4,5,12.0,2011,6,5,8.0,4.0,257.0,0,20.0,5,Other position
+28,webber,WEB,Red Bull,5,3,10.0,2011,4,3,12.0,3.0,258.0,0,22.0,3,P3
+29,button,BUT,McLaren,6,4,8.0,2011,2,4,18.0,2.0,270.0,0,26.0,2,P2
+30,massa,MAS,Ferrari,7,8,6.0,2011,5,7,10.0,6.0,118.0,0,16.0,6,Other position
+31,buemi,BUE,Toro Rosso,8,10,4.0,2011,13,12,0.0,15.0,15.0,0,4.0,10,Other position
+32,sutil,SUT,Force India,9,16,2.0,2011,11,17,0.0,9.0,42.0,0,2.0,12,Other position
+33,resta,DIR,Force India,10,14,1.0,2011,10,14,1.0,13.0,27.0,0,2.0,12,Other position
+34,alguersuari,ALG,Toro Rosso,11,12,0.0,2011,14,13,0.0,14.0,26.0,0,0.0,18,Other position
+35,heidfeld,HEI,Renault,12,18,0.0,2011,3,6,15.0,11.0,34.0,0,15.0,7,Other position
+36,trulli,TRU,Lotus,13,20,0.0,2011,20,20,0.0,21.0,0.0,0,0.0,18,Other position
+37,ambrosio,DAM,Virgin,14,22,0.0,2011,19,22,0.0,24.0,0.0,0,0.0,18,Other position
+38,glock,GLO,Virgin,15,21,0.0,2011,16,21,0.0,25.0,0.0,0,0.0,18,Other position
+39,barrichello,BAR,Williams,16,17,0.0,2011,22,15,0.0,17.0,4.0,0,0.0,18,Other position
+40,rosberg,ROS,Mercedes,17,7,0.0,2011,12,9,0.0,7.0,89.0,0,0.0,18,Other position
+41,kovalainen,KOV,Lotus,18,19,0.0,2011,15,19,0.0,22.0,0.0,0,0.0,18,Other position
+42,michael_schumacher,MSC,Mercedes,19,11,0.0,2011,9,11,2.0,8.0,76.0,0,2.0,12,Other position
+43,maldonado,MAL,Williams,20,15,0.0,2011,24,18,0.0,19.0,1.0,0,0.0,18,Other position
+44,kobayashi,KOB,Sauber,21,9,0.0,2011,7,10,6.0,12.0,30.0,0,6.0,9,Other position
+45,perez,PER,Sauber,22,13,0.0,2011,21,16,0.0,16.0,14.0,0,0.0,18,Other position
+46,button,BUT,McLaren,1,2,25.0,2012,14,2,0.0,5.0,188.0,0,25.0,3,P3
+47,vettel,VET,Red Bull,2,6,18.0,2012,11,5,0.0,1.0,281.0,1,18.0,6,Other position
+48,hamilton,HAM,McLaren,3,1,15.0,2012,3,1,15.0,4.0,190.0,0,30.0,2,P2
+49,webber,WEB,Red Bull,4,5,12.0,2012,4,4,12.0,6.0,179.0,0,24.0,4,Other position
+50,alonso,ALO,Ferrari,5,12,10.0,2012,1,8,25.0,2.0,278.0,0,35.0,1,P1
+51,kobayashi,KOB,Sauber,6,13,8.0,2012,23,17,0.0,12.0,60.0,0,8.0,8,Other position
+52,raikkonen,RAI,Lotus F1,7,17,6.0,2012,5,10,10.0,3.0,207.0,0,16.0,7,Other position
+53,perez,PER,Sauber,8,22,4.0,2012,2,9,18.0,10.0,66.0,0,22.0,5,Other position
+54,ricciardo,RIC,Toro Rosso,9,10,2.0,2012,12,15,0.0,18.0,10.0,0,2.0,12,Other position
+55,resta,DIR,Force India,10,15,1.0,2012,7,14,6.0,14.0,46.0,0,7.0,10,Other position
+56,vergne,VER,Toro Rosso,11,11,0.0,2012,8,18,4.0,17.0,16.0,0,4.0,11,Other position
+57,rosberg,ROS,Mercedes,12,7,0.0,2012,13,7,0.0,9.0,93.0,0,0.0,18,Other position
+58,maldonado,MAL,Williams,13,8,0.0,2012,19,11,0.0,15.0,45.0,0,0.0,18,Other position
+59,glock,GLO,Marussia,14,20,0.0,2012,17,20,0.0,20.0,0.0,0,0.0,18,Other position
+60,pic,PIC,Marussia,15,21,0.0,2012,20,21,0.0,21.0,0.0,0,0.0,18,Other position
+61,bruno_senna,SEN,Williams,16,14,0.0,2012,6,13,8.0,16.0,31.0,0,8.0,8,Other position
+62,massa,MAS,Ferrari,17,16,0.0,2012,15,12,0.0,7.0,122.0,0,0.0,18,Other position
+63,kovalainen,KOV,Caterham,18,18,0.0,2012,18,24,0.0,22.0,0.0,0,0.0,18,Other position
+64,petrov,PET,Caterham,19,19,0.0,2012,16,19,0.0,19.0,0.0,0,0.0,18,Other position
+65,michael_schumacher,MSC,Mercedes,20,4,0.0,2012,10,3,1.0,13.0,49.0,0,1.0,14,Other position
+66,grosjean,GRO,Lotus F1,21,3,0.0,2012,24,6,0.0,8.0,96.0,0,0.0,18,Other position
+67,hulkenberg,HUL,Force India,22,9,0.0,2012,9,16,2.0,11.0,63.0,0,2.0,12,Other position
+68,raikkonen,RAI,Lotus F1,1,7,25.0,2013,7,10,6.0,5.0,183.0,0,31.0,2,P2
+69,alonso,ALO,Ferrari,2,5,18.0,2013,22,3,0.0,2.0,242.0,0,18.0,6,Other position
+70,vettel,VET,Red Bull,3,1,15.0,2013,1,1,25.0,1.0,397.0,1,40.0,1,P1
+71,massa,MAS,Ferrari,4,4,12.0,2013,5,2,10.0,8.0,112.0,0,22.0,5,Other position
+72,hamilton,HAM,Mercedes,5,3,10.0,2013,3,4,15.0,4.0,189.0,0,25.0,4,Other position
+73,webber,WEB,Red Bull,6,2,8.0,2013,2,5,18.0,3.0,199.0,0,26.0,3,P3
+74,sutil,SUT,Force India,7,12,6.0,2013,20,8,0.0,13.0,29.0,0,6.0,9,Other position
+75,resta,DIR,Force India,8,9,4.0,2013,21,15,0.0,12.0,48.0,0,4.0,10,Other position
+76,button,BUT,McLaren,9,10,2.0,2013,17,7,0.0,9.0,73.0,0,2.0,12,Other position
+77,grosjean,GRO,Lotus F1,10,8,1.0,2013,6,11,8.0,7.0,132.0,0,9.0,8,Other position
+78,perez,PER,McLaren,11,15,0.0,2013,9,9,2.0,11.0,49.0,0,2.0,12,Other position
+79,vergne,VER,Toro Rosso,12,13,0.0,2013,10,17,1.0,15.0,13.0,0,1.0,14,Other position
+80,gutierrez,GUT,Sauber,13,18,0.0,2013,12,14,0.0,16.0,6.0,0,0.0,18,Other position
+81,bottas,BOT,Williams,14,16,0.0,2013,11,18,0.0,17.0,4.0,0,0.0,18,Other position
+82,jules_bianchi,BIA,Marussia,15,19,0.0,2013,13,19,0.0,19.0,0.0,0,0.0,18,Other position
+83,pic,PIC,Caterham,16,22,0.0,2013,14,20,0.0,20.0,0.0,0,0.0,18,Other position
+84,chilton,CHI,Marussia,17,20,0.0,2013,16,21,0.0,23.0,0.0,0,0.0,18,Other position
+85,garde,VDG,Caterham,18,21,0.0,2013,15,22,0.0,21.0,0.0,0,0.0,18,Other position
+86,ricciardo,RIC,Toro Rosso,19,14,0.0,2013,18,13,0.0,14.0,20.0,0,0.0,18,Other position
+87,rosberg,ROS,Mercedes,20,6,0.0,2013,4,6,12.0,6.0,171.0,0,12.0,7,Other position
+88,maldonado,MAL,Williams,21,17,0.0,2013,19,16,0.0,18.0,1.0,0,0.0,18,Other position
+89,hulkenberg,HUL,Sauber,22,11,0.0,2013,8,12,4.0,10.0,51.0,0,4.0,10,Other position
+90,rosberg,ROS,Mercedes,1,3,25.0,2014,2,3,18.0,2.0,317.0,0,43.0,1,P1
+91,kevin_magnussen,MAG,McLaren,2,4,18.0,2014,9,8,2.0,11.0,55.0,0,20.0,5,Other position
+92,button,BUT,McLaren,3,10,15.0,2014,6,10,8.0,8.0,126.0,0,23.0,4,Other position
+93,alonso,ALO,Ferrari,4,5,12.0,2014,4,4,12.0,6.0,161.0,0,24.0,3,P3
+94,bottas,BOT,Williams,5,15,10.0,2014,8,18,4.0,4.0,186.0,0,14.0,8,Other position
+95,hulkenberg,HUL,Force India,6,7,8.0,2014,5,7,10.0,9.0,96.0,0,18.0,6,Other position
+96,raikkonen,RAI,Ferrari,7,11,6.0,2014,12,6,0.0,12.0,55.0,0,6.0,9,Other position
+97,vergne,VER,Toro Rosso,8,6,4.0,2014,19,9,0.0,13.0,22.0,0,4.0,11,Other position
+98,kvyat,KVY,Toro Rosso,9,8,2.0,2014,10,11,1.0,15.0,8.0,0,3.0,12,Other position
+99,perez,PER,Force India,10,16,1.0,2014,22,14,0.0,10.0,59.0,0,1.0,13,Other position
+100,sutil,SUT,Sauber,11,13,0.0,2014,18,17,0.0,18.0,0.0,0,0.0,18,Other position
+101,gutierrez,GUT,Sauber,12,20,0.0,2014,17,12,0.0,20.0,0.0,0,0.0,18,Other position
+102,chilton,CHI,Marussia,13,17,0.0,2014,15,21,0.0,21.0,0.0,0,0.0,18,Other position
+103,jules_bianchi,BIA,Marussia,14,18,0.0,2014,20,19,0.0,17.0,2.0,0,0.0,18,Other position
+104,grosjean,GRO,Lotus F1,15,22,0.0,2014,11,15,0.0,14.0,8.0,0,0.0,18,Other position
+105,maldonado,MAL,Lotus F1,16,21,0.0,2014,21,16,0.0,16.0,2.0,0,0.0,18,Other position
+106,ericsson,ERI,Caterham,17,19,0.0,2014,14,22,0.0,19.0,0.0,0,0.0,18,Other position
+107,vettel,VET,Red Bull,18,12,0.0,2014,3,2,15.0,5.0,167.0,0,15.0,7,Other position
+108,hamilton,HAM,Mercedes,19,1,0.0,2014,1,1,25.0,1.0,384.0,1,25.0,2,P2
+109,massa,MAS,Williams,20,9,0.0,2014,7,13,6.0,7.0,134.0,0,6.0,9,Other position
+110,kobayashi,KOB,Caterham,21,14,0.0,2014,13,20,0.0,22.0,0.0,0,0.0,18,Other position
+111,ricciardo,RIC,Red Bull,22,2,0.0,2014,16,5,0.0,3.0,238.0,0,0.0,18,Other position
+112,hamilton,HAM,Mercedes,1,1,25.0,2015,2,1,18.0,1.0,381.0,1,43.0,1,P1
+113,rosberg,ROS,Mercedes,2,2,18.0,2015,3,3,15.0,2.0,322.0,0,33.0,3,P3
+114,vettel,VET,Ferrari,3,4,15.0,2015,1,2,25.0,3.0,278.0,0,40.0,2,P2
+115,massa,MAS,Williams,4,3,12.0,2015,6,7,8.0,6.0,121.0,0,20.0,4,Other position
+116,nasr,NAS,Sauber,5,10,10.0,2015,12,16,0.0,13.0,27.0,0,10.0,6,Other position
+117,ricciardo,RIC,Red Bull,6,6,8.0,2015,10,4,1.0,8.0,92.0,0,9.0,8,Other position
+118,hulkenberg,HUL,Force India,7,13,6.0,2015,14,13,0.0,10.0,58.0,0,6.0,10,Other position
+119,ericsson,ERI,Sauber,8,15,4.0,2015,19,9,0.0,18.0,9.0,0,4.0,12,Other position
+120,sainz,SAI,Toro Rosso,9,7,2.0,2015,8,15,4.0,15.0,18.0,0,6.0,10,Other position
+121,perez,PER,Force India,10,14,1.0,2015,13,14,0.0,9.0,78.0,0,1.0,14,Other position
+122,button,BUT,McLaren,11,16,0.0,2015,17,17,0.0,16.0,16.0,0,0.0,16,Other position
+123,raikkonen,RAI,Ferrari,12,5,0.0,2015,4,11,12.0,4.0,150.0,0,12.0,5,Other position
+124,max_verstappen,VER,Toro Rosso,13,11,0.0,2015,7,6,6.0,12.0,49.0,0,6.0,10,Other position
+125,grosjean,GRO,Lotus F1,14,8,0.0,2015,11,10,0.0,11.0,51.0,0,0.0,16,Other position
+126,maldonado,MAL,Lotus F1,15,9,0.0,2015,16,12,0.0,14.0,27.0,0,0.0,16,Other position
+127,kvyat,KVY,Red Bull,16,12,0.0,2015,9,5,2.0,7.0,95.0,0,2.0,13,Other position
+128,bottas,BOT,Williams,18,0,0.0,2015,5,8,10.0,5.0,136.0,0,10.0,6,Other position
+129,rosberg,ROS,Mercedes,1,2,25.0,2016,1,2,25.0,1.0,385.0,1,50.0,1,P1
+130,hamilton,HAM,Mercedes,2,1,18.0,2016,3,1,15.0,2.0,380.0,0,33.0,2,P2
+131,vettel,VET,Ferrari,3,3,15.0,2016,21,3,0.0,4.0,212.0,0,15.0,6,Other position
+132,ricciardo,RIC,Red Bull,4,8,12.0,2016,4,5,12.0,3.0,256.0,0,24.0,3,P3
+133,massa,MAS,Williams,5,6,10.0,2016,8,7,4.0,11.0,53.0,0,14.0,7,Other position
+134,grosjean,GRO,Haas F1 Team,6,19,8.0,2016,5,9,10.0,13.0,29.0,0,18.0,4,Other position
+135,hulkenberg,HUL,Force India,7,10,6.0,2016,15,8,0.0,9.0,72.0,0,6.0,10,Other position
+136,bottas,BOT,Williams,8,16,4.0,2016,9,6,2.0,8.0,85.0,0,6.0,10,Other position
+137,sainz,SAI,Toro Rosso,9,7,2.0,2016,18,11,0.0,12.0,46.0,0,2.0,12,Other position
+138,max_verstappen,VER,Toro Rosso,10,5,1.0,2016,6,10,8.0,5.0,204.0,0,9.0,8,Other position
+139,jolyon_palmer,PAL,Renault,11,13,0.0,2016,22,19,0.0,18.0,1.0,0,0.0,17,Other position
+140,kevin_magnussen,MAG,Renault,12,14,0.0,2016,11,22,0.0,16.0,7.0,0,0.0,17,Other position
+141,perez,PER,Force India,13,9,0.0,2016,16,18,0.0,7.0,101.0,0,0.0,17,Other position
+142,button,BUT,McLaren,14,12,0.0,2016,20,14,0.0,15.0,21.0,0,0.0,17,Other position
+143,nasr,NAS,Sauber,15,17,0.0,2016,14,21,0.0,17.0,2.0,0,0.0,17,Other position
+144,wehrlein,WEH,Manor Marussia,16,21,0.0,2016,13,16,0.0,19.0,1.0,0,0.0,17,Other position
+145,ericsson,ERI,Sauber,17,15,0.0,2016,12,17,0.0,22.0,0.0,0,0.0,17,Other position
+146,raikkonen,RAI,Ferrari,18,4,0.0,2016,2,4,18.0,6.0,186.0,0,18.0,4,Other position
+147,haryanto,HAR,Manor Marussia,19,22,0.0,2016,17,20,0.0,24.0,0.0,0,0.0,17,Other position
+148,gutierrez,GUT,Haas F1 Team,20,20,0.0,2016,19,13,0.0,21.0,0.0,0,0.0,17,Other position
+149,kvyat,KVY,Red Bull,22,18,0.0,2016,7,15,6.0,14.0,25.0,0,6.0,10,Other position
+150,vettel,VET,Ferrari,1,2,25.0,2017,2,2,18.0,2.0,317.0,0,43.0,1,P1
+151,hamilton,HAM,Mercedes,2,1,18.0,2017,1,1,25.0,1.0,363.0,1,43.0,1,P1
+152,bottas,BOT,Mercedes,3,3,15.0,2017,6,3,8.0,3.0,305.0,0,23.0,4,Other position
+153,raikkonen,RAI,Ferrari,4,4,12.0,2017,5,4,10.0,4.0,205.0,0,22.0,5,Other position
+154,max_verstappen,VER,Red Bull,5,5,10.0,2017,3,16,15.0,6.0,168.0,0,25.0,3,P3
+155,massa,MAS,Williams,6,7,8.0,2017,14,6,0.0,11.0,43.0,0,8.0,8,Other position
+156,perez,PER,Force India,7,10,6.0,2017,9,8,2.0,7.0,100.0,0,8.0,8,Other position
+157,sainz,SAI,Toro Rosso,8,8,4.0,2017,7,11,6.0,9.0,54.0,0,10.0,7,Other position
+158,kvyat,KVY,Toro Rosso,9,9,2.0,2017,17,9,0.0,19.0,5.0,0,2.0,11,Other position
+159,ocon,OCO,Force India,10,13,1.0,2017,10,17,1.0,8.0,87.0,0,2.0,11,Other position
+160,hulkenberg,HUL,Renault,11,11,0.0,2017,12,7,0.0,10.0,43.0,0,0.0,16,Other position
+161,giovinazzi,GIO,Sauber,12,16,0.0,2017,19,18,0.0,22.0,0.0,0,0.0,16,Other position
+162,vandoorne,VAN,McLaren,13,18,0.0,2017,18,15,0.0,16.0,13.0,0,0.0,16,Other position
+163,alonso,ALO,McLaren,14,12,0.0,2017,16,13,0.0,15.0,17.0,0,0.0,16,Other position
+164,kevin_magnussen,MAG,Haas F1 Team,15,17,0.0,2017,8,12,4.0,14.0,19.0,0,4.0,10,Other position
+165,stroll,STR,Williams,16,20,0.0,2017,20,10,0.0,12.0,40.0,0,0.0,16,Other position
+166,ricciardo,RIC,Red Bull,17,0,0.0,2017,4,5,12.0,5.0,200.0,0,12.0,6,Other position
+167,ericsson,ERI,Sauber,18,14,0.0,2017,15,14,0.0,20.0,0.0,0,0.0,16,Other position
+168,jolyon_palmer,PAL,Renault,19,19,0.0,2017,13,20,0.0,17.0,8.0,0,0.0,16,Other position
+169,grosjean,GRO,Haas F1 Team,20,6,0.0,2017,11,19,0.0,13.0,28.0,0,0.0,16,Other position
+170,vettel,VET,Ferrari,1,3,25.0,2018,1,1,25.0,2.0,320.0,0,50.0,1,P1
+171,hamilton,HAM,Mercedes,2,1,18.0,2018,3,9,15.0,1.0,408.0,1,33.0,2,P2
+172,raikkonen,RAI,Ferrari,3,2,15.0,2018,18,2,0.0,3.0,251.0,0,15.0,5,Other position
+173,ricciardo,RIC,Red Bull,4,8,12.0,2018,20,4,0.0,6.0,170.0,0,12.0,7,Other position
+174,alonso,ALO,McLaren,5,10,10.0,2018,7,13,6.0,11.0,50.0,0,16.0,4,Other position
+175,max_verstappen,VER,Red Bull,6,4,8.0,2018,19,15,0.0,4.0,249.0,0,8.0,10,Other position
+176,hulkenberg,HUL,Renault,7,7,6.0,2018,6,7,8.0,7.0,69.0,0,14.0,6,Other position
+177,bottas,BOT,Mercedes,8,15,4.0,2018,2,3,18.0,5.0,247.0,0,22.0,3,P3
+178,vandoorne,VAN,McLaren,9,11,2.0,2018,8,14,4.0,16.0,12.0,0,6.0,11,Other position
+179,sainz,SAI,Renault,10,9,1.0,2018,11,10,0.0,10.0,53.0,0,1.0,13,Other position
+180,perez,PER,Force India,11,12,0.0,2018,16,12,0.0,8.0,62.0,0,0.0,17,Other position
+181,ocon,OCO,Force India,12,14,0.0,2018,10,8,1.0,12.0,49.0,0,1.0,13,Other position
+182,leclerc,LEC,Sauber,13,18,0.0,2018,12,19,0.0,13.0,39.0,0,0.0,17,Other position
+183,stroll,STR,Williams,14,13,0.0,2018,14,20,0.0,18.0,6.0,0,0.0,17,Other position
+184,brendon_hartley,HAR,Toro Rosso,15,16,0.0,2018,17,11,0.0,19.0,4.0,0,0.0,17,Other position
+185,grosjean,GRO,Haas F1 Team,16,6,0.0,2018,13,16,0.0,14.0,37.0,0,0.0,17,Other position
+186,kevin_magnussen,MAG,Haas F1 Team,17,5,0.0,2018,5,6,10.0,9.0,56.0,0,10.0,9,Other position
+187,gasly,GAS,Toro Rosso,18,20,0.0,2018,4,5,12.0,15.0,29.0,0,12.0,7,Other position
+188,ericsson,ERI,Sauber,19,17,0.0,2018,9,17,2.0,17.0,9.0,0,2.0,12,Other position
+189,sirotkin,SIR,Williams,20,19,0.0,2018,15,18,0.0,20.0,1.0,0,0.0,17,Other position
+190,bottas,BOT,Mercedes,1,2,26.0,2019,2,4,18.0,2.0,326.0,0,44.0,1,P1
+191,hamilton,HAM,Mercedes,2,1,18.0,2019,1,3,25.0,1.0,413.0,1,43.0,2,P2
+192,max_verstappen,VER,Red Bull,3,4,15.0,2019,4,5,12.0,3.0,278.0,0,27.0,3,P3
+193,vettel,VET,Ferrari,4,3,12.0,2019,5,2,10.0,5.0,240.0,0,22.0,5,Other position
+194,leclerc,LEC,Ferrari,5,5,10.0,2019,3,1,16.0,4.0,264.0,0,26.0,4,Other position
+195,kevin_magnussen,MAG,Haas F1 Team,6,7,8.0,2019,13,6,0.0,16.0,20.0,0,8.0,7,Other position
+196,hulkenberg,HUL,Renault,7,11,6.0,2019,17,17,0.0,14.0,37.0,0,6.0,9,Other position
+197,raikkonen,RAI,Alfa Romeo,8,9,4.0,2019,7,8,6.0,12.0,43.0,0,10.0,6,Other position
+198,stroll,STR,Racing Point,9,16,2.0,2019,14,18,0.0,15.0,21.0,0,2.0,11,Other position
+199,kvyat,KVY,Toro Rosso,10,15,1.0,2019,12,15,0.0,13.0,37.0,0,1.0,13,Other position
+200,gasly,GAS,Red Bull,11,17,0.0,2019,8,13,4.0,7.0,95.0,0,4.0,10,Other position
+201,norris,NOR,McLaren,12,8,0.0,2019,6,9,8.0,11.0,49.0,0,8.0,7,Other position
+202,perez,PER,Racing Point,13,10,0.0,2019,10,14,1.0,10.0,52.0,0,1.0,13,Other position
+203,albon,ALB,Toro Rosso,14,13,0.0,2019,9,12,2.0,8.0,92.0,0,2.0,11,Other position
+204,giovinazzi,GIO,Alfa Romeo,15,14,0.0,2019,11,16,0.0,17.0,14.0,0,0.0,17,Other position
+205,russell,RUS,Williams,16,19,0.0,2019,15,19,0.0,20.0,0.0,0,0.0,17,Other position
+206,kubica,KUB,Williams,17,20,0.0,2019,16,20,0.0,19.0,1.0,0,0.0,17,Other position
+207,grosjean,GRO,Haas F1 Team,18,6,0.0,2019,20,11,0.0,18.0,8.0,0,0.0,17,Other position
+208,ricciardo,RIC,Renault,19,12,0.0,2019,18,10,0.0,9.0,54.0,0,0.0,17,Other position
+209,sainz,SAI,McLaren,20,18,0.0,2019,19,7,0.0,6.0,96.0,0,0.0,17,Other position
+210,bottas,BOT,Mercedes,1,1,25.0,2020,2,4,18.0,2.0,223.0,0,43.0,1,P1
+211,leclerc,LEC,Ferrari,2,7,18.0,2020,19,14,0.0,8.0,98.0,0,18.0,4,Other position
+212,norris,NOR,McLaren,3,3,16.0,2020,5,9,10.0,9.0,97.0,0,26.0,3,P3
+213,hamilton,HAM,Mercedes,4,5,12.0,2020,1,1,25.0,1.0,347.0,1,37.0,2,P2
+214,sainz,SAI,McLaren,5,8,10.0,2020,9,3,3.0,6.0,105.0,0,13.0,7,Other position
+215,perez,PER,Racing Point,6,6,8.0,2020,6,17,8.0,4.0,125.0,0,16.0,5,Other position
+216,gasly,GAS,AlphaTauri,7,12,6.0,2020,15,7,0.0,10.0,75.0,0,6.0,9,Other position
+217,ocon,OCO,Renault,8,14,4.0,2020,18,5,0.0,12.0,62.0,0,4.0,11,Other position
+218,giovinazzi,GIO,Alfa Romeo,9,18,2.0,2020,14,19,0.0,17.0,4.0,0,2.0,13,Other position
+219,vettel,VET,Ferrari,10,11,1.0,2020,20,10,0.0,13.0,33.0,0,1.0,14,Other position
+220,latifi,LAT,Williams,11,20,0.0,2020,17,18,0.0,21.0,0.0,0,0.0,18,Other position
+221,kvyat,KVY,AlphaTauri,12,13,0.0,2020,10,13,1.0,14.0,32.0,0,1.0,14,Other position
+222,albon,ALB,Red Bull,13,4,0.0,2020,4,6,12.0,7.0,105.0,0,12.0,8,Other position
+223,raikkonen,RAI,Alfa Romeo,14,19,0.0,2020,11,16,0.0,16.0,4.0,0,0.0,18,Other position
+224,russell,RUS,Williams,15,17,0.0,2020,16,11,0.0,18.0,3.0,0,0.0,18,Other position
+225,grosjean,GRO,Haas F1 Team,16,15,0.0,2020,13,0,0.0,19.0,2.0,0,0.0,18,Other position
+226,kevin_magnussen,MAG,Haas F1 Team,17,16,0.0,2020,12,15,0.0,20.0,1.0,0,0.0,18,Other position
+227,stroll,STR,Racing Point,18,9,0.0,2020,7,12,6.0,11.0,75.0,0,6.0,9,Other position
+228,ricciardo,RIC,Renault,19,10,0.0,2020,8,8,4.0,5.0,119.0,0,4.0,11,Other position
+229,max_verstappen,VER,Red Bull,20,2,0.0,2020,3,2,15.0,3.0,214.0,0,15.0,6,Other position
+230,hamilton,HAM,Mercedes,1,2,25.0,2021,2,1,19.0,2.0,387.5,0,44.0,1,P1
+231,max_verstappen,VER,Red Bull,2,1,18.0,2021,1,3,25.0,1.0,395.5,1,43.0,2,P2
+232,bottas,BOT,Mercedes,3,3,16.0,2021,18,8,0.0,3.0,226.0,0,16.0,5,Other position
+233,norris,NOR,McLaren,4,7,12.0,2021,3,7,15.0,6.0,160.0,0,27.0,3,P3
+234,perez,PER,Red Bull,5,0,10.0,2021,11,2,0.0,4.0,190.0,0,10.0,8,Other position
+235,leclerc,LEC,Ferrari,6,4,8.0,2021,4,4,12.0,7.0,159.0,0,20.0,4,Other position
+236,ricciardo,RIC,McLaren,7,6,6.0,2021,6,6,8.0,8.0,115.0,0,14.0,6,Other position
+237,sainz,SAI,Ferrari,8,8,4.0,2021,5,11,10.0,5.0,164.5,0,14.0,6,Other position
+238,tsunoda,TSU,AlphaTauri,9,13,2.0,2021,12,20,0.0,14.0,32.0,0,2.0,11,Other position
+239,stroll,STR,Aston Martin,10,10,1.0,2021,8,10,4.0,13.0,34.0,0,5.0,10,Other position
+240,raikkonen,RAI,Alfa Romeo,11,14,0.0,2021,13,16,0.0,16.0,10.0,0,0.0,17,Other position
+241,giovinazzi,GIO,Alfa Romeo,12,12,0.0,2021,14,17,0.0,18.0,3.0,0,0.0,17,Other position
+242,ocon,OCO,Alpine F1 Team,13,16,0.0,2021,9,9,2.0,11.0,74.0,0,2.0,11,Other position
+243,russell,RUS,Williams,14,15,0.0,2021,19,12,0.0,15.0,16.0,0,0.0,17,Other position
+244,vettel,VET,Aston Martin,15,20,0.0,2021,15,0,0.0,12.0,43.0,0,0.0,17,Other position
+245,mick_schumacher,MSC,Haas F1 Team,16,18,0.0,2021,16,18,0.0,19.0,0.0,0,0.0,17,Other position
+246,gasly,GAS,AlphaTauri,17,5,0.0,2021,7,5,6.0,9.0,110.0,0,6.0,9,Other position
+247,latifi,LAT,Williams,18,17,0.0,2021,20,14,0.0,17.0,7.0,0,0.0,17,Other position
+248,alonso,ALO,Alpine F1 Team,19,9,0.0,2021,10,15,1.0,10.0,81.0,0,1.0,13,Other position
+249,mazepin,MAZ,Haas F1 Team,20,19,0.0,2021,17,19,0.0,21.0,0.0,0,0.0,17,Other position
+250,leclerc,LEC,Ferrari,1,1,26.0,2022,2,2,19.0,2.0,308.0,0,45.0,1,P1
+251,sainz,SAI,Ferrari,2,3,18.0,2022,3,3,15.0,5.0,246.0,0,33.0,2,P2
+252,hamilton,HAM,Mercedes,3,5,15.0,2022,10,15,1.0,6.0,240.0,0,16.0,5,Other position
+253,russell,RUS,Mercedes,4,9,12.0,2022,5,6,10.0,4.0,275.0,0,22.0,4,Other position
+254,kevin_magnussen,MAG,Haas F1 Team,5,7,10.0,2022,9,10,2.0,13.0,25.0,0,12.0,7,Other position
+255,bottas,BOT,Alfa Romeo,6,6,8.0,2022,15,8,0.0,10.0,49.0,0,8.0,9,Other position
+256,ocon,OCO,Alpine F1 Team,7,11,6.0,2022,6,5,8.0,8.0,92.0,0,14.0,6,Other position
+257,tsunoda,TSU,AlphaTauri,8,16,4.0,2022,19,19,0.0,17.0,12.0,0,4.0,11,Other position
+258,alonso,ALO,Alpine F1 Team,9,8,2.0,2022,16,7,0.0,9.0,81.0,0,2.0,13,Other position
+259,zhou,ZHO,Alfa Romeo,10,15,1.0,2022,11,12,0.0,18.0,6.0,0,1.0,14,Other position
+260,mick_schumacher,MSC,Haas F1 Team,11,12,0.0,2022,20,0,0.0,16.0,12.0,0,0.0,17,Other position
+261,stroll,STR,Aston Martin,12,19,0.0,2022,13,13,0.0,15.0,18.0,0,0.0,17,Other position
+262,albon,ALB,Williams,13,14,0.0,2022,14,16,0.0,19.0,4.0,0,0.0,17,Other position
+263,ricciardo,RIC,McLaren,14,18,0.0,2022,17,14,0.0,11.0,37.0,0,0.0,17,Other position
+264,norris,NOR,McLaren,15,13,0.0,2022,7,11,6.0,7.0,122.0,0,6.0,10,Other position
+265,latifi,LAT,Williams,16,20,0.0,2022,18,18,0.0,20.0,2.0,0,0.0,17,Other position
+266,hulkenberg,HUL,Aston Martin,17,17,0.0,2022,12,17,0.0,22.0,0.0,0,0.0,17,Other position
+267,perez,PER,Red Bull,18,4,0.0,2022,4,1,12.0,3.0,305.0,0,12.0,7,Other position
+268,max_verstappen,VER,Red Bull,19,2,0.0,2022,1,4,25.0,1.0,454.0,1,25.0,3,P3
+269,gasly,GAS,AlphaTauri,20,10,0.0,2022,8,9,4.0,14.0,23.0,0,4.0,11,Other position
+270,max_verstappen,VER,Red Bull,1,1,25.0,2023,2,15,19.0,1.0,575.0,1,44.0,1,P1
+271,perez,PER,Red Bull,2,2,18.0,2023,1,1,25.0,2.0,285.0,0,43.0,2,P2
+272,alonso,ALO,Aston Martin,3,5,15.0,2023,3,2,15.0,4.0,206.0,0,30.0,3,P3
+273,sainz,SAI,Ferrari,4,4,12.0,2023,6,4,8.0,7.0,200.0,0,20.0,4,Other position
+274,hamilton,HAM,Mercedes,5,7,10.0,2023,5,7,10.0,3.0,234.0,0,20.0,4,Other position
+275,stroll,STR,Aston Martin,6,8,8.0,2023,20,5,0.0,10.0,74.0,0,8.0,7,Other position
+276,russell,RUS,Mercedes,7,6,6.0,2023,4,3,12.0,8.0,175.0,0,18.0,6,Other position
+277,bottas,BOT,Alfa Romeo,8,12,4.0,2023,18,14,0.0,15.0,10.0,0,4.0,10,Other position
+278,gasly,GAS,Alpine F1 Team,9,20,2.0,2023,9,9,2.0,11.0,62.0,0,4.0,10,Other position
+279,albon,ALB,Williams,10,15,1.0,2023,19,17,0.0,13.0,27.0,0,1.0,12,Other position
+280,tsunoda,TSU,AlphaTauri,11,14,0.0,2023,11,16,0.0,14.0,17.0,0,0.0,17,Other position
+281,sargeant,SAR,Williams,12,16,0.0,2023,16,20,0.0,21.0,1.0,0,0.0,17,Other position
+282,kevin_magnussen,MAG,Haas F1 Team,13,17,0.0,2023,10,13,1.0,19.0,3.0,0,1.0,12,Other position
+283,de_vries,DEV,AlphaTauri,14,19,0.0,2023,14,18,0.0,22.0,0.0,0,0.0,17,Other position
+284,hulkenberg,HUL,Haas F1 Team,15,10,0.0,2023,12,10,0.0,16.0,9.0,0,0.0,17,Other position
+285,zhou,ZHO,Alfa Romeo,16,13,0.0,2023,13,11,0.0,18.0,6.0,0,0.0,17,Other position
+286,norris,NOR,McLaren,17,11,0.0,2023,17,19,0.0,6.0,205.0,0,0.0,17,Other position
+287,ocon,OCO,Alpine F1 Team,18,9,0.0,2023,8,6,4.0,12.0,58.0,0,4.0,10,Other position
+288,leclerc,LEC,Ferrari,19,3,0.0,2023,7,12,6.0,5.0,206.0,0,6.0,8,Other position
+289,piastri,PIA,McLaren,20,18,0.0,2023,15,8,0.0,9.0,97.0,0,0.0,17,Other position
+290,max_verstappen,VER,Red Bull,1,1,26.0,2024,1,1,25.0,1.0,437.0,1,51.0,1,P1
+291,perez,PER,Red Bull,2,5,18.0,2024,2,3,18.0,8.0,152.0,0,36.0,2,P2
+292,leclerc,LEC,Ferrari,4,2,12.0,2024,3,2,16.0,3.0,356.0,0,28.0,3,P3
+293,russell,RUS,Mercedes,5,3,10.0,2024,6,7,8.0,6.0,245.0,0,18.0,4,Other position
+294,norris,NOR,McLaren,6,7,8.0,2024,8,6,4.0,2.0,374.0,0,12.0,6,Other position
+295,hamilton,HAM,Mercedes,7,9,6.0,2024,9,8,2.0,7.0,223.0,0,8.0,8,Other position
+296,piastri,PIA,McLaren,8,8,4.0,2024,4,5,12.0,4.0,292.0,0,16.0,5,Other position
+297,alonso,ALO,Aston Martin,9,6,2.0,2024,5,4,10.0,9.0,70.0,0,12.0,6,Other position
+298,stroll,STR,Aston Martin,10,12,1.0,2024,19,10,0.0,13.0,24.0,0,1.0,9,Other position
+299,zhou,ZHO,Sauber,11,17,0.0,2024,18,20,0.0,20.0,4.0,0,0.0,15,Other position
+300,kevin_magnussen,MAG,Haas F1 Team,12,15,0.0,2024,12,13,0.0,15.0,16.0,0,0.0,15,Other position
+301,ricciardo,RIC,RB F1 Team,13,14,0.0,2024,16,14,0.0,17.0,12.0,0,0.0,15,Other position
+302,tsunoda,TSU,RB F1 Team,14,11,0.0,2024,15,9,0.0,12.0,30.0,0,0.0,15,Other position
+303,albon,ALB,Williams,15,13,0.0,2024,11,12,0.0,16.0,12.0,0,0.0,15,Other position
+304,hulkenberg,HUL,Haas F1 Team,16,10,0.0,2024,10,15,1.0,11.0,41.0,0,1.0,9,Other position
+305,ocon,OCO,Alpine F1 Team,17,19,0.0,2024,13,17,0.0,14.0,23.0,0,0.0,15,Other position
+306,gasly,GAS,Alpine F1 Team,18,20,0.0,2024,20,18,0.0,10.0,42.0,0,0.0,15,Other position
+307,bottas,BOT,Sauber,19,16,0.0,2024,17,16,0.0,22.0,0.0,0,0.0,15,Other position
+308,sargeant,SAR,Williams,20,18,0.0,2024,14,19,0.0,23.0,0.0,0,0.0,15,Other position
+309,norris,NOR,McLaren,1,1,25.0,2025,2,3,18.0,1.0,423.0,1,43.0,1,P1
+310,max_verstappen,VER,Red Bull,2,3,18.0,2025,4,4,12.0,2.0,421.0,0,30.0,2,P2
+311,russell,RUS,Mercedes,3,4,15.0,2025,3,2,15.0,4.0,319.0,0,30.0,2,P2
+312,antonelli,ANT,Mercedes,4,16,12.0,2025,6,8,8.0,7.0,150.0,0,20.0,5,Other position
+313,albon,ALB,Williams,5,6,10.0,2025,7,10,6.0,8.0,73.0,0,16.0,6,Other position
+314,stroll,STR,Aston Martin,6,13,8.0,2025,9,14,2.0,16.0,33.0,0,10.0,7,Other position
+315,hulkenberg,HUL,Sauber,7,17,6.0,2025,15,12,0.0,11.0,51.0,0,6.0,9,Other position
+316,leclerc,LEC,Ferrari,8,7,4.0,2025,18,6,0.0,5.0,242.0,0,4.0,10,Other position
+317,piastri,PIA,McLaren,9,2,2.0,2025,1,1,25.0,3.0,410.0,0,27.0,4,Other position
+318,hamilton,HAM,Ferrari,10,8,1.0,2025,19,5,0.0,6.0,156.0,0,1.0,12,Other position
+319,gasly,GAS,Alpine F1 Team,11,9,0.0,2025,20,16,0.0,18.0,22.0,0,0.0,17,Other position
+320,tsunoda,TSU,RB F1 Team,12,5,0.0,2025,16,9,0.0,17.0,33.0,0,0.0,17,Other position
+321,ocon,OCO,Haas F1 Team,13,19,0.0,2025,5,11,10.0,15.0,38.0,0,10.0,7,Other position
+322,bearman,BEA,Haas F1 Team,14,20,0.0,2025,8,17,4.0,13.0,41.0,0,4.0,10,Other position
+323,lawson,LAW,Red Bull,15,18,0.0,2025,12,20,0.0,14.0,38.0,0,0.0,17,Other position
+324,bortoleto,BOR,Sauber,16,15,0.0,2025,14,19,0.0,19.0,19.0,0,0.0,17,Other position
+325,alonso,ALO,Aston Martin,17,12,0.0,2025,17,13,0.0,10.0,56.0,0,0.0,17,Other position
+326,sainz,SAI,Williams,18,10,0.0,2025,10,15,1.0,9.0,64.0,0,1.0,12,Other position
+327,doohan,DOO,Alpine F1 Team,19,14,0.0,2025,13,18,0.0,21.0,0.0,0,0.0,17,Other position
+328,hadjar,HAD,RB F1 Team,20,11,0.0,2025,11,7,0.0,12.0,51.0,0,0.0,17,Other position
